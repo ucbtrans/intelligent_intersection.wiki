@@ -21,5 +21,11 @@
     - Remove paths which do not belong to the streets forming the intersection
     - Crop paths and their boundaries within the crop radius
     - Form a list of nodes referenced in the intersection data
+    - Sort paths by ID
     - Package the cleaned paths and nodes data into the osmnx format
+
+4. Obtain railway track data if any for the intersection.  Function: get_railway_data(x_data, city_data), module:  intersection.
+    - Conduct steps similar to the street data above.
+
+5. Get footway data for the intersection: either crosswalks or footways along the streets if availible. Function: get_footway_data(x_data, city_data), module:  intersection. 
  
