@@ -65,7 +65,7 @@
      - Identify the destination lane for each origin lane
      - Check if the turn goes via a link
      - Check validity of the turn from origin to destination
-     - Intersect the origin lane with all crossing traffic to determine the position of the stop line. Identify and exclude almost parallel traffic (less than 30 degree angle) when intersecting with the origin lane. The center of a vehicle stopped at the stop line assumed at 10 m from the edge of the crossing traffic 
+     - Intersect the origin lane with all crossing traffic to determine the position of the stop line. Identify and exclude almost parallel traffic (less than 30 degree angle) when intersecting with the origin lane. The center of a vehicle positioned at the stop line assumed at the distance of 10 m from the edge of the crossing traffic 
      - Obtain a point where the origin lane left border would intersect the destination lane left border. This creates a turning angle
      - Construct an arch touching both origin and destination borders
      - Construct a guideway left border by merging the origin left border, turning arc and destination left border
