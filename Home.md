@@ -35,3 +35,11 @@
     - Set direction for each path: to_intersection or from_intersection
     - Sort paths by ID
     - Package the footway data into a list of dictionaries.
+
+6. Get public transit data around the intersection.  Function: get_public_transit_data(x_data, city_data), module:  intersection.
+    - Get a list of nodes with references to public transit within the intersection boundaries
+    - Package the nodes into a list of dictionaries
+
+7. Construct lanes from paths. Functions: create_lane() and merge_lanes(lanes, nodes_dict), module: lane.
+    - Create lanes from each path.  Set borders, medians, direction and parameters
+    - Merge left turn, through and right turn lanes constructed from different paths into longer lanes coming to intersection and leaving the intersection.  Merging lanes require merging borders/medians and parameters.
