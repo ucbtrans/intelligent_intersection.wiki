@@ -57,3 +57,17 @@
 
 10. Set meta data and package the intersection data into a dictionary.  Function: get_intersection_data(street_tuple, city_data, size=500.0, crop_radius=150.0), module intersection.
 
+
+## B. Construct Guideways
+
+11. Construct turning guideways (left, right, u-turn). Multiple functions, module: guideway.
+     - Identify a list of origin lanes where a turn is allowed
+     - Identify the destination lane for each origin lane
+     - Check if the turn goes via a link
+     - Check validity of the turn from origin to destination
+     - Calculate vehicle position at the stop line
+     - Obtain a point where the origin lane left border would intersect the destination lane left border. This creates a turning angle
+     - Construct an arch touching both origin and destination borders
+     - Construct a guideway left border by merging the origin left border, turning arc and destination left border
+     - Repeat same for the right border and median
+     - Set guideway ID and parameters and package into a dictionary
