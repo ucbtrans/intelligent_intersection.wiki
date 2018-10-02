@@ -1,8 +1,16 @@
 # Top Level Algorithm Steps
 
-1. Get input data either from an XML file in the JOSM format or downloading from OSM.  Function: get_data(), module: api.
+1. Get input data either from an XML file in the JOSM format or downloading from OSM.  Function: get_data(city_name=None, file_name=None), module: api.
     - From file: the input data get cleaned and converted into the osmnx format
     - From OSM: the downloaded data get converted into the osmnx format
-    - Both: paths, nodes and relations get separated into three lists and packaged into a dictionary along with the raw data. 
-2. 
+    - Both: paths, nodes and relations get separated into three objects and packaged into a dictionary along with the raw data. Street names added to nodes.
+2. Create an intersection dictionary.  Function: create_intersection(street_tuple, data, size=500.0, crop_radius=150.0), module:  intersection.
+    - Parse street names forming an intersection
+    - Identifying the intersection center, nodes, boundaries, crop radius
+    - Packaging into a dictionary
+3. Obtain street data for the intersection. Function: get_street_data(x_data, city_data), module:  intersection.
+    - Get raw street data either from the file or downloaded from OSM
+    - OSM may have errors.  Apply automatic correction for known OSM problems
+    - Convert two way paths into oneway paths 
+    - Split paths if to make sure each segment intersects or join at the beginning or end.
  
