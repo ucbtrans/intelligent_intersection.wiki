@@ -5,6 +5,7 @@
 1. Get input data either from an XML file in the JOSM format or downloading from OSM.  Function: get_data(city_name=None, file_name=None), module: api.
     - From file: the input data get cleaned and converted into the osmnx format
     - From OSM: the downloaded data get converted into the osmnx format
+    - Both: assign street names to nodes
     - Both: paths, nodes and relations get separated into three objects and packaged into a dictionary along with the raw data. Street names added to nodes.
 
 2. Create an intersection dictionary.  Function: create_intersection(street_tuple, data, size=500.0, crop_radius=150.0), module:  intersection.
