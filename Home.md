@@ -10,8 +10,8 @@
 
 2. Create an intersection dictionary.  Function: create_intersection(street_tuple, data, size=500.0, crop_radius=150.0), module:  intersection.
     - Parse street names forming an intersection
-    - Identifying the intersection center, nodes, boundaries, crop radius
-    - Packaging into a dictionary.
+    - Identify the intersection center, nodes, boundaries, crop radius
+    - Package into a dictionary.
 
 3. Obtain street data for the intersection. Function: get_street_data(x_data, city_data), module:  intersection.
     - Get raw street data either from the file or downloaded from OSM
