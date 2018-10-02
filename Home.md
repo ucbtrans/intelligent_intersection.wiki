@@ -25,7 +25,13 @@
     - Package the cleaned paths and nodes data into the osmnx format
 
 4. Obtain railway track data if any for the intersection.  Function: get_railway_data(x_data, city_data), module:  intersection.
-    - Conduct steps similar to the street data above.
+    - Conduct steps similar to the street data above
+    - Package the railway data into a list of dictionaries
 
-5. Get footway data for the intersection: either crosswalks or footways along the streets if availible. Function: get_footway_data(x_data, city_data), module:  intersection. 
- 
+5. Get footway data for the intersection: either crosswalks or footways along the streets if availible. Function: get_footway_data(x_data, city_data), module:  intersection.
+    - Get raw footway data either from the file or downloaded from OSM
+    - Convert each path from a 1D element into 2D one by adding left and right boundaries
+    - Crop paths and their boundaries within the crop radius 
+    - Set direction for each path: to_intersection or from_intersection
+    - Sort paths by ID
+    - Package the footway data into a list of dictionaries.
