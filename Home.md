@@ -42,4 +42,11 @@
 
 7. Construct lanes from paths. Functions: create_lane() and merge_lanes(lanes, nodes_dict), module: lane.
     - Create lanes from each path.  Set borders, medians, direction and parameters
+    - The default lane width assumed at 10.1 ft (3.08 m) unless the input data specifies the actual width 
     - Merge left turn, through and right turn lanes constructed from different paths into longer lanes coming to intersection and leaving the intersection.  Merging lanes require merging borders/medians and parameters.
+    - Construct and merge railway tracks in the similar manner
+    - Identify whether bicycle lanes are dedicated or shared for each lane. Construct bicycle lanes
+    - Set lane IDs
+    - Package lanes in a list of dictionaries.
+
+8. Construct streets by combining merged lanes on one side of the intersection.  Function: get_list_of_streets(intersection_data), module: street.
