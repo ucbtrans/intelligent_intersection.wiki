@@ -1,5 +1,7 @@
 # Top Level Algorithm Steps
 
+## A. Create Intersection
+
 1. Get input data either from an XML file in the JOSM format or downloading from OSM.  Function: get_data(city_name=None, file_name=None), module: api.
     - From file: the input data get cleaned and converted into the osmnx format
     - From OSM: the downloaded data get converted into the osmnx format
@@ -50,3 +52,8 @@
     - Package lanes in a list of dictionaries.
 
 8. Construct streets by combining merged lanes on one side of the intersection.  Function: get_list_of_streets(intersection_data), module: street.
+
+9. Create simulated crosswalks if the input data missing crosswalk positions.  Function: get_simulated_crosswalks(intersection_data['street_data'], crosswalks, width=1.8), module: footway.
+
+10. Set meta data and package the intersection data into a dictionary.  Function: get_intersection_data(street_tuple, city_data, size=500.0, crop_radius=150.0), module intersection.
+
