@@ -16,7 +16,7 @@
     - Split paths if to make sure each segment intersects or join at the beginning or end
     - Convert two way paths into oneway paths
     - Set direction for each path: to_intersection or from_intersection
-    - Apply manual correction for know OSM errors
+    - Apply manual correction for known OSM errors
     - Convert each path from a 1D element into 2D one by adding left and right boundaries
     - Remove paths which do not belong to the streets forming the intersection
     - Crop paths and their boundaries within the crop radius
