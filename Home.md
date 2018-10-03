@@ -71,3 +71,11 @@
      - Construct a guideway left border by merging the origin left border, turning arch and destination left border
      - Repeat same for the right border and median
      - Set guideway ID and parameters and package into a dictionary
+
+12. Construct through guideways. Function: get_through_guideways(intersection_data['merged_lanes']), module: guideway.
+     - Identify a list of origin lanes for through guideways
+     - Identify a destination lane for each eligible origin lane.  The destination lane may belong to a different street, in this case the destination lane has to have a common node with the oprigin and the angle is less than 30 degree (otherwise, it is a turn)
+     - Construct the left, right borders and the median for the guideway
+     - Set guideway ID and parameters and package into a dictionary
+
+13. Construct railway guideways in the similar manner as above (through only). Function: get_through_guideways(intersection_data['merged_tracks']), module guideway.
