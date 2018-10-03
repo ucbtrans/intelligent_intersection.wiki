@@ -79,3 +79,10 @@
      - Set guideway ID and parameters and package into a dictionary
 
 13. Construct railway guideways in the similar manner as above (through only). Function: get_through_guideways(intersection_data['merged_tracks']), module guideway.
+
+14. Construct bicycle guideways. Functions: various, module guideway.
+     - Create right turn and through bicycle guideways in the similar manager as above
+     - Identify origin and destination bicycle lanes for the left turn
+     - Construct left turn bicycle guideways assuming the bicyclist conducts the left turn instantly without an arch.
+
+15. Create mete_data for lanes, tracks, and guideways. Function: set_meta_data(lanes, intersection_data, max_distance=20.0) module: meta
