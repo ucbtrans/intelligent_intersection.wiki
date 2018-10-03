@@ -86,3 +86,15 @@
      - Construct left turn bicycle guideways assuming the bicyclist conducts the left turn instantly without an arch.
 
 15. Create meta data for lanes, tracks, and guideways. Function: set_meta_data(lanes, intersection_data, max_distance=20.0) module: meta
+     - Calculate number of lanes per exit or approach
+     - Identify presence of traffic signals
+     - Set max speed limit
+     - Min/max turn angle
+     - Public transit information
+     - Curvature of lanes
+     - Diameter of the intersection
+     - Distance to the next intersection
+     - Distance to a railway crossing if applicable
+
+
+## C. Calculate Conflict Zones
