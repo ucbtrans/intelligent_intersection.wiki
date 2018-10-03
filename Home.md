@@ -85,4 +85,4 @@
      - Identify origin and destination bicycle lanes for the left turn
      - Construct left turn bicycle guideways assuming the bicyclist conducts the left turn instantly without an arch.
 
-15. Create mete_data for lanes, tracks, and guideways. Function: set_meta_data(lanes, intersection_data, max_distance=20.0) module: meta
+15. Create meta data for lanes, tracks, and guideways. Function: set_meta_data(lanes, intersection_data, max_distance=20.0) module: meta
