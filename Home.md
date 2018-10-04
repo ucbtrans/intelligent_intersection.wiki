@@ -130,4 +130,5 @@
      - Get a list of shadows for each blocking guideway and the point of view (see above)
      - Intersect each shadow pieces with the conflict guideway creating a list of shadowed areas of the conflict guideway
      - Combine all shadowed areas into a blind zone
+     - If the blind zone overlaps with the specified conflict zone, then remove the overlapping portion from the blind zone
      - Package the blind zone into a dictionary.
