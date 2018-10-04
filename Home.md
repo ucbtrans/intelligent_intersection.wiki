@@ -110,3 +110,10 @@
 
 
 ## D. Identify Blind Zones
+
+18. Construct a shadow by the specified point of view and blocking object. Function: get_shadow_polygon(point, block), module: blind.
+     - Get a sector defined by a point and a blocking object.  Assuming that a source of light is located at the point.
+     - Split the sector into two pieces: one that is closer to the point and therefore not in the shadow, and another one that is behind the block and is in the shadow. 
+     - Remove the blocking polygon from the sector
+     - Identify the shadow piece gets by having the largest area versus other pieces
+     - Convert into a Shapely polygon representing the are shadowed area.
