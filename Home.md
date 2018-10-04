@@ -98,3 +98,9 @@
 
 
 ## C. Calculate Conflict Zones
+
+16. Get conflict zones for a single guideway.  Function: get_conflict_zones_per_guideway(guideway_data, all_guideways, polygons_dict), module: conflict.
+     - Identify guideways intersecting the specified guideway
+     - Check if the intersection has been previously found
+     - Convert guideways to Shapely polygons and find the intersection 
+
