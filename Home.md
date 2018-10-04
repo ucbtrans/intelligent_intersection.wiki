@@ -118,8 +118,16 @@
      - Construct a polygon from the two sector pieces
      - Combine such polygons for each border fragment into one defining the view sector for the entire object.
 
-19. Construct a shadow by the specified point of view and blocking object. Function: get_shadow_polygon(point, block), module: blind.
-     - Get a sector polygon defined by a point and a blocking object (see above), assuming that a source of light is located at the point
-     - Remove the blocking polygon from the sector
-     - Identify the shadow piece gets by having the largest area versus other pieces
-     - Convert into a Shapely polygon representing the are shadowed area.
+19. Construct a shadow by the specified point of view and blocking object. Function: get_shadow_polygon_list(point, block), module: blind.
+     - Get a sector polygon defined by a point and a blocking object (see above), assuming that a source of light is located at the point of view
+     - Remove the blocking object from the sector polygon.  As the result the sector polygon gets split in two or more pieces
+     - Identify the sector pieces that area in the shadow by eliminating the pieces that are directly adjacent to the source of light (point of view)
+     - Create a list of shadowed polygons.
+
+20. Construct a blind zone by the specified point, guideway, conflict zone and list of blocking guideways. Function: get_blind_zone_data(point, current_guideway, conflict_zone, blocking_guideways, all_guideways), module: blind.
+     - Get the longitude and latitude of the point position
+     - Identify the conflict guideway forming the specified conflict zone
+     - Get a list of shadows for each blocking guideway and the point of view (see above)
+     - Intersect each shadow pieces with the conflict guideway creating a list of shadowed areas of the conflict guideway
+     - Combine all shadowed areas into a blind zone
+     - Package the blind zone into a dictionary.
