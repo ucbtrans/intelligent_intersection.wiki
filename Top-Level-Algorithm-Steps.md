@@ -74,7 +74,7 @@
 
 12. Construct through guideways. Function: `get_through_guideways(intersection_data['merged_lanes'])`, module: `guideway`.
      - Identify a list of origin lanes for through guideways
-     - Identify a destination lane for each eligible origin lane.  The destination lane may belong to a different street, in this case the destination lane has to have a common node with the oprigin and the angle is less than 30 degree (otherwise, it is a turn)
+     - Identify a destination lane for each eligible origin lane.  The destination lane may belong to a different street, in this case the destination lane has to have a common node with the oprigin and the angle is **less than 30 degree** (otherwise, it is a turn)
      - Construct the left, right borders and the median for the guideway
      - Set guideway ID and parameters and package into a dictionary
 
