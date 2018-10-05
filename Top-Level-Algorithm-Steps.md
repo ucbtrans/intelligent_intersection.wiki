@@ -1,4 +1,4 @@
-# Top Level Algorithm Steps
+# OpenStreetMap data processing to compute guideways, crosswalks conflict and blind zones   list of algorithms
 
 ## A. Create Intersection
 
