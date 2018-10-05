@@ -1,3 +1,5 @@
+> Location of the `whl` files: [https://www.lfd.uci.edu/~gohlke/pythonlibs](https://www.lfd.uci.edu/~gohlke/pythonlibs)
+
 # General
 * [numpy](http://www.numpy.org)
 * [scikit-learn](http://scikit-learn.org)
@@ -16,5 +18,3 @@
 
 # KML
 * [simplekml](https://simplekml.readthedocs.io/en/latest/gettingstarted.html)
-
-> Location of the `whl` files: [https://www.lfd.uci.edu/~gohlke/pythonlibs](https://www.lfd.uci.edu/~gohlke/pythonlibs)
