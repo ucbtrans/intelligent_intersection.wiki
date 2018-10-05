@@ -97,7 +97,7 @@
      - Distance to a railway crossing if applicable
 
 
-## C. Calculate Conflict Zones
+## C. Compute Conflict Zones
 
 16. Get conflict zones for a single guideway.  Function: `get_conflict_zones_per_guideway(guideway_data, all_guideways, polygons_dict)`, module: `conflict`.
      - Identify guideways intersecting the specified guideway
@@ -109,7 +109,7 @@
 17. Combine all conflict zones for all guideways into a list
 
 
-## D. Identify Blind Zones
+## D. Identify Potential Blind Zones
 
 18. Construct a Shapely polygon from a view sector for the specified point of view and object. Function: `combine_sector_polygons(point, object)`, module: `blind`.
      - Convert the object into a list border fragments from node to node 
