@@ -1,2 +1,2 @@
-* [Description of steps](https://github.com/ucbtrans/intelligent_intersection/wiki/Top-Level-Algorithm-Steps) to process OpenStreetMap data and compute guideways, crosswalks, conflict and blind zones
+* [Description of steps](https://github.com/ucbtrans/intelligent_intersection/wiki/Top-Level-Algorithmic-Steps) to process OpenStreetMap data and compute guideways, crosswalks, conflict and blind zones
 * [Required Python packages](https://github.com/ucbtrans/intelligent_intersection/wiki/Required-Python-Packages) for intersection analysis
